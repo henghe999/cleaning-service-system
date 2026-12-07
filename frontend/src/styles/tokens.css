@@ -1,0 +1,64 @@
+:root {
+  --bg-canvas: #f7f5f0;
+  --bg-canvas-elevated: #fbfaf7;
+  --bg-surface: #ffffff;
+  --bg-surface-subtle: #f2efe8;
+  --bg-surface-muted: #ebe6dc;
+  --bg-ink-surface: #161b1d;
+
+  --ink-primary: #171c1e;
+  --ink-secondary: #4c565c;
+  --ink-muted: #7a848a;
+  --ink-inverse: #f7f5f0;
+
+  --border-hairline: rgba(23, 28, 30, 0.085);
+  --border-subtle: rgba(23, 28, 30, 0.13);
+  --border-strong: rgba(23, 28, 30, 0.24);
+
+  --sage-600: #1b5e50;
+  --sage-500: #247564;
+  --sage-100: #e8f3ef;
+  --sage-200: #cde4dc;
+
+  --terracotta-600: #ad5c2e;
+  --terracotta-500: #c56d3b;
+  --terracotta-100: #faf0e8;
+  --terracotta-200: #f0d7c3;
+
+  --slate-600: #304b73;
+  --slate-500: #3d5d8d;
+  --slate-100: #ecf1f8;
+  --slate-200: #cfdded;
+
+  --status-ok: #197a56;
+  --status-ok-bg: #e7f6ef;
+  --status-warn: #a6631b;
+  --status-warn-bg: #fdf3e4;
+  --status-err: #c23b33;
+  --status-err-bg: #fceceb;
+
+  --font-serif: 'Noto Serif SC', 'Source Han Serif SC', 'Songti SC', Georgia, serif;
+  --font-sans: 'Inter', -apple-system, BlinkMacSystemFont, 'PingFang SC', 'Hiragino Sans GB',
+    'Microsoft YaHei UI', sans-serif;
+  --font-mono: 'JetBrains Mono', 'Cascadia Code', ui-monospace, SFMono-Regular, Menlo, monospace;
+
+  --radius-xs: 6px;
+  --radius-sm: 10px;
+  --radius-md: 16px;
+  --radius-lg: 24px;
+  --radius-xl: 32px;
+  --radius-pill: 9999px;
+
+  --shadow-xs: 0 1px 2px rgba(23, 28, 30, 0.04);
+  --shadow-sm: 0 4px 16px -4px rgba(23, 28, 30, 0.06), 0 1px 3px rgba(23, 28, 30, 0.04);
+  --shadow-md: 0 14px 36px -12px rgba(23, 28, 30, 0.1), 0 2px 6px rgba(23, 28, 30, 0.04);
+  --shadow-lg: 0 26px 64px -18px rgba(23, 28, 30, 0.16), 0 4px 14px rgba(23, 28, 30, 0.05);
+
+  --ease-out-expo: cubic-bezier(0.22, 1, 0.36, 1);
+  --duration-fast: 160ms;
+  --duration-base: 280ms;
+  --duration-slow: 460ms;
+
+  --container-max: 1180px;
+  --header-height: 70px;
+}

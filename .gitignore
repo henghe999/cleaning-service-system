@@ -1,0 +1,28 @@
+# Graduation scratch & document deliverables (excluded per repo policy)
+/.work/
+/output/
+
+# Backend (Java / Maven / Python helper)
+backend/target/
+**/__pycache__/
+*.py[cod]
+
+# Frontend (Node / Vite)
+frontend/node_modules/
+frontend/dist/
+*.local
+
+# Environment & secrets (keep *.example)
+.env
+.env.*
+!.env.example
+
+# IDE, OS & temp files
+.idea/
+*.iml
+.vscode/
+.DS_Store
+Thumbs.db
+~$*
+*.log
+*.tmp
